@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tzutalin.github.io/TaiwanTradingLab-site/sitemap.xml
